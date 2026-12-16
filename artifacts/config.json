@@ -1,0 +1,7 @@
+{
+  "max_words": 10000,
+  "vocab_size": 10000,
+  "max_len": 543,
+  "embedding_dim": 64,
+  "threshold": 0.5
+}
