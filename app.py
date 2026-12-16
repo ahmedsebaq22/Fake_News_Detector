@@ -51,8 +51,8 @@ def predict_news(text: str, config: dict, tfidf_vectorizer, lr_model, tokenizer,
     x_lstm = prepare_lstm_input(text, tokenizer, config)
     lstm_prob = float(lstm_model.predict(x_lstm, verbose=0)[0][0])
 
-    lr_pred = "Fake" if lr_prob >= threshold else "Real"
-    lstm_pred = "Fake" if lstm_prob >= threshold else "Real"
+    lr_pred = "Real" if lr_prob >= threshold else "Fake"
+    lstm_pred = "Real" if lstm_prob >= threshold else "Fake"
 
     return {
         "lr_label": lr_pred,
